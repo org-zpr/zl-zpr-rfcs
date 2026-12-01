@@ -7,7 +7,8 @@ on:
 
 jobs:
   notify:
-    uses: org-zpr/zpr-dev-tools/.github/workflows/pr-review-notify.yml@main
+    # In-tree copy in the monorepo, pinned to v0.2.0 (no upstream org-zpr/zpr-* workflows).
+    uses: org-zpr/zl-zpr/.github/workflows/pr-review-notify.yml@4a9384f8cda15b0c7b254e33b31f16d417dca24f
     secrets:
       SLACK_WEBHOOK_URL: ${{ secrets.SLACK_ALERT_WEBHOOK_URL }}
 
